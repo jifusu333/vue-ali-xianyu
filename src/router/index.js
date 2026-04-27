@@ -17,6 +17,8 @@ import Pay from '@/pages/Pay'
 import Addr from '@/pages/Addr'
 import Order from '@/pages/Order'
 import Fabu from '@/pages/Fabu'
+import Nearby from '@/pages/Nearby'
+import Favorites from '@/pages/Favorites'
 Vue.use(Router)
 
 export default new Router({
@@ -90,6 +92,14 @@ export default new Router({
       {
         path: '/fabu',
         component: Fabu
+      },
+      {
+        path: '/nearby',
+        component: Nearby
+      },
+      {
+        path: '/favorites',
+        component: Favorites
       }
     ]
 })

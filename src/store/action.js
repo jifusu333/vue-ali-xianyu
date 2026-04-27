@@ -115,6 +115,12 @@ export default {
 	},
 	setUserinfo: ({commit}, userinfo) =>{
 		commit('setUserinfo', userinfo)
+	},
+	addFavorite: ({commit}, item) => {
+		commit('addFavorite', item)
+	},
+	removeFavorite: ({commit}, id) => {
+		commit('removeFavorite', id)
 	}
 
 }

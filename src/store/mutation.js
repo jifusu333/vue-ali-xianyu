@@ -25,7 +25,8 @@ const state = {
 	curindex: 0,
 	fabuinfo: [],
 	show: true,
-	userinfo: {}
+	userinfo: {},
+	favorites: []
 }
 const mutations = {
 	setShow: (state, bool) =>{
@@ -153,6 +154,17 @@ const mutations = {
 		window.localStorage.setItem('useravatar',userinfo.avatar)
 		state.userinfo = userinfo
 		console.log(state.userinfo)
+	},
+	addFavorite: (state, item) => {
+		const exists = state.favorites.some(fav => fav.id === item.id)
+		if (!exists) {
+			state.favorites.push(item)
+		}
+		console.log('添加收藏:', state.favorites)
+	},
+	removeFavorite: (state, id) => {
+		state.favorites = state.favorites.filter(fav => fav.id !== id)
+		console.log('移除收藏:', state.favorites)
 	}
 
 }
