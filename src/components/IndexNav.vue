@@ -2,7 +2,7 @@
 <div class="news">
 <mt-navbar :class="totop?'fixed':'mint-navbar'" v-model="selected">
   <mt-tab-item id="1"><p class="f14">新鲜的</p></mt-tab-item>
-  <mt-tab-item id="2"><p class="f14">附近的</p></mt-tab-item>
+  <mt-tab-item id="2" @click.native="goToNearby"><p class="f14">附近的</p></mt-tab-item>
 </mt-navbar>
 <!-- tab-container -->
 <mt-tab-container class="container" v-model="selected">
@@ -218,6 +218,9 @@ export default {
 			console.log(this.news[id-1])
 			this.$store.dispatch('setNews', this.news[id-1])
 			this.$router.push({path: '/buy'})
+		},
+		goToNearby() {
+			this.$router.push({path: '/nearby'})
 		}
 	},
 	mounted() {

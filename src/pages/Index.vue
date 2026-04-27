@@ -24,10 +24,6 @@
 		</section>
 		
 		<div class="function-bar">
-			<div class="function-item" @click="goToNearby">
-				<span class="icon">📍</span>
-				<span class="text">附近</span>
-			</div>
 			<div class="function-item" @click="goToFavorites">
 				<span class="icon">❤️</span>
 				<span class="text">收藏夹</span>
